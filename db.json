@@ -1,0 +1,99 @@
+{
+  "posts": [
+    {
+      "title": "a title",
+      "views": 100,
+      "isDeleted": false,
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "title": "another title",
+      "views": 200,
+      "isDeleted": false
+    },
+    {
+      "id": "3",
+      "title": "another title",
+      "views": 300,
+      "isDeleted": false
+    },
+    {
+      "id": "4",
+      "title": "chu tu",
+      "views": "999",
+      "isDeleted": false
+    },
+    {
+      "title": "hgeheeh",
+      "views": "100",
+      "isDeleted": true,
+      "id": "5"
+    },
+    {
+      "id": "6",
+      "title": "h50",
+      "views": "999",
+      "isDeleted": false
+    },
+    {
+      "title": "kem10",
+      "views": "90999",
+      "isDeleted": false,
+      "id": "7"
+    },
+    {
+      "title": "nghiep",
+      "views": "900",
+      "isDeleted": true,
+      "id": "8"
+    },
+    {
+      "title": "dang",
+      "views": "1",
+      "isDeleted": false,
+      "id": "9"
+    },
+    {
+      "title": "3333",
+      "views": "333333",
+      "isDeleted": true,
+      "id": "10"
+    }
+  ],
+  "comments": [
+    {
+      "id": "1",
+      "text": "a comment about post 1",
+      "postId": "1",
+      "isDeleted": false
+    },
+    {
+      "id": "2",
+      "text": "another comment about post 1",
+      "postId": "1",
+      "isDeleted": false
+    },
+    {
+      "text": "11111111111",
+      "postId": "11111111111111111111111111",
+      "isDeleted": true,
+      "id": "3"
+    },
+    {
+      "id": "4",
+      "text": "bài đẹp quá",
+      "postId": "3",
+      "isDeleted": false
+    },
+    {
+      "id": "5",
+      "text": "hahahahaha",
+      "postId": "9",
+      "isDeleted": false
+    }
+  ],
+  "profile": {
+    "name": "typicode"
+  }
+}
